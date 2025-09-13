@@ -1,0 +1,16 @@
+{
+    "window.zoomLevel": 0,
+    "terminal.integrated.shell.windows": "C:\\cygwin64\\bin\\bash.exe",
+    "terminal.integrated.shellArgs.windows": [
+        "/bin/xhere",
+        "/bin/bash"
+    ],
+    "files.autoSave": "afterDelay",
+    "explorer.confirmDragAndDrop": false,
+    "workbench.sideBar.location": "left",
+    "C_Cpp.updateChannel": "Insiders",
+    "[c]": {
+        
+    },
+    "terminal.external.windowsExec": "C:\\WINDOWS\\System32\\cmd.exe"
+}

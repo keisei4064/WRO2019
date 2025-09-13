@@ -1,0 +1,12 @@
+APPL_COBJS += app_part.o
+APPL_COBJS += variables.o
+APPL_COBJS += move_base.o
+APPL_COBJS += linetrace.o
+APPL_COBJS += wro_device.o
+APPL_COBJS += color_sensor.o
+APPL_COBJS += data_log.o
+APPL_COBJS += sound.o
+APPL_COBJS += other.o
+APPL_COBJS += tool.o
+APPL_COBJS += surprise.o
+APPL_COBJS += surprise_move.o
